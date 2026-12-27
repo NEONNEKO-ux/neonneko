@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+IndexNow: fbb7ef3327fb408a618956082144208b
+Sitemap: https://neonneko-ux.github.io/neonneko/sitemap.xml
